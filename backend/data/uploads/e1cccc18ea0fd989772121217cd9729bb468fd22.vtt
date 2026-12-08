@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Biến lưu dữ liệu để dùng lại. Chọn kiểu số nguyên khi đếm, kiểu số thực khi đo lường và chuỗi để biểu diễn văn bản.
+
+00:00:06.000 --> 00:00:12.000
+01. Chọn kiểu dữ liệu: Số nguyên phù hợp với số đếm. Số thực phù hợp với nhiệt độ, kích thước hoặc trung bình.
+
+00:00:12.000 --> 00:00:18.000
+Boolean biểu diễn giá trị đúng hoặc sai, còn chuỗi dùng để lưu trữ văn bản.
+
+00:00:18.000 --> 00:00:24.000
+02. Phép gán thay đổi giá trị đang lưu trong biến, không phải một phương trình toán học. Với x = 3, gán x = x + 2 khiến x nhận giá trị 5.
+
+00:00:24.000 --> 00:00:30.000
+03. Cần nhớ: Java yêu cầu khai báo kiểu tường minh, còn Python và JavaScript gán kiểu cho giá trị ở thời điểm chạy.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Khai báo các biến với kiểu dữ liệu phù hợp cho từng loại thông tin và in ra màn hình.

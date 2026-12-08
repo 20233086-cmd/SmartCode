@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Danh sách List là cấu trúc dữ liệu linh hoạt trong Python dùng để lưu trữ tập hợp các phần tử theo thứ tự.
+
+00:00:06.000 --> 00:00:12.000
+01. Bạn có thể dễ dàng thêm phần tử vào cuối danh sách bằng append, sửa qua chỉ số hoặc xóa phần tử bằng pop và remove.
+
+00:00:12.000 --> 00:00:18.000
+02. Python hỗ trợ duyệt danh sách trực tiếp bằng vòng lặp for cùng các hàm tiện ích có sẵn như sum, min và max.
+
+00:00:18.000 --> 00:00:24.000
+03. List comprehension là cú pháp đặc trưng của Python giúp lọc và biến đổi danh sách cực kỳ ngắn gọn trên một dòng.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Khi muốn nhân bản một danh sách sang biến mới, hãy dùng phương thức copy để tránh làm thay đổi dữ liệu gốc.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Danh sách và mảng trong Python, vận dụng các thao tác trên List để giải quyết bài toán.

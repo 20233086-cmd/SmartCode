@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Bài ôn tập tổng hợp giúp hệ thống hóa toàn bộ kiến thức nền tảng của Python cơ bản để giải quyết bài toán thực tế.
+
+00:00:06.000 --> 00:00:12.000
+01. Khi đọc dữ liệu đầu vào từ bàn phím, luôn nhớ ép kiểu từ chuỗi sang số nguyên hoặc danh sách số trước khi tính toán.
+
+00:00:12.000 --> 00:00:18.000
+02. Kết hợp vòng lặp, điều kiện lọc và các hàm tổng hợp giúp xử lý dữ liệu sạch sẽ và chính xác chỉ trong vài dòng mã.
+
+00:00:18.000 --> 00:00:24.000
+03. Chia bài toán lớn thành các hàm nhỏ có đầu vào và đầu ra rõ ràng giúp mã nguồn dễ theo dõi và hạn chế sai sót.
+
+00:00:24.000 --> 00:00:30.000
+04. Trước khi nộp bài, hãy kiểm tra lỗi thụt lề, phân biệt chia thực với chia nguyên và tránh chia cho độ dài danh sách rỗng.
+
+00:00:30.000 --> 00:00:36.000
+Sẵn sàng cho thử thách tổng hợp: Hãy phân tích kỹ đề bài, chia nhỏ thành các hàm và kiểm thử đầy đủ. Chúc bạn thành công!

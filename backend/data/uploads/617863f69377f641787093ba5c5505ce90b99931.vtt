@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Mảng và danh sách cho phép lưu trữ nhiều phần tử cùng kiểu dữ liệu trong một biến duy nhất để dễ quản lý.
+
+00:00:06.000 --> 00:00:12.000
+01. Mảng có kích thước cố định ngay từ lúc tạo. Phần tử đầu tiên có chỉ số 0 và phần tử cuối có chỉ số bằng độ dài trừ 1.
+
+00:00:12.000 --> 00:00:18.000
+02. Vòng lặp for-each giúp duyệt qua từng phần tử của mảng một cách ngắn gọn và tránh lỗi vượt quá chỉ số mảng.
+
+00:00:18.000 --> 00:00:24.000
+03. Khi chưa biết trước số lượng phần tử, dùng ArrayList để dễ dàng thêm mới bằng add, lấy bằng get và xóa bằng remove.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Mảng dùng thuộc tính length và cố định kích thước, còn ArrayList dùng phương thức size và tự co giãn linh hoạt.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Danh sách và mảng, viết chương trình duyệt và xử lý các phần tử.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Mảng trong JavaScript là cấu trúc danh sách linh hoạt, tự động co giãn kích thước và đánh chỉ số bắt đầu từ 0.
+
+00:00:06.000 --> 00:00:12.000
+01. Bạn có thể dễ dàng thêm hoặc bớt phần tử ở cuối mảng bằng push và pop, hoặc ở đầu mảng bằng unshift và shift.
+
+00:00:12.000 --> 00:00:18.000
+02. Vòng lặp for of giúp duyệt qua từng phần tử của mảng một cách ngắn gọn và tránh lỗi vượt quá chỉ số.
+
+00:00:18.000 --> 00:00:24.000
+03. Hai phương thức mạnh mẽ của mảng JavaScript là filter để lọc phần tử theo điều kiện và map để biến đổi từng phần tử.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Dùng toán tử ba chấm spread để tạo bản sao độc lập cho mảng, tránh làm thay đổi mảng gốc ngoài ý muốn.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Danh sách và mảng trong JavaScript và vận dụng các phương thức mảng để giải bài.

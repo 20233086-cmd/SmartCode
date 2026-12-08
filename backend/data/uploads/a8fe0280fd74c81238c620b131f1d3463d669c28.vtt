@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Trong thực tế, dữ liệu đầu vào thường lẫn giá trị rỗng, sai kiểu hoặc ngoài phạm vi cho phép nên cần lọc và kiểm tra trước khi xử lý.
+
+00:00:08.000 --> 00:00:16.000
+01. Để tránh lỗi ValueError khi gặp chữ cái hoặc chuỗi rỗng, hãy bọc bước ép kiểu float trong khối try except và kiểm tra ngưỡng từ 0 đến 10.
+
+00:00:16.000 --> 00:00:24.000
+02. Duyệt tuần tự từng phần tử thô, gọi hàm kiểm tra và chỉ nối vào danh sách kết quả khi giá trị trả về khác None.
+
+00:00:24.000 --> 00:00:32.000
+03. Python cung cấp hàm all để xác nhận toàn bộ danh sách đều đạt chuẩn và hàm any để phát hiện nhanh xem có phần tử nào vi phạm hay không.
+
+00:00:32.000 --> 00:00:40.000
+04. Với dữ liệu văn bản như số điện thoại hay mã học viên, hãy kết hợp kiểm tra độ dài, ký tự số bằng isdigit và tiền tố bắt đầu.
+
+00:00:40.000 --> 00:00:48.000
+05. Dùng thêm một tập hợp set để đánh dấu các mã đã xuất hiện giúp loại bỏ bản ghi trùng lặp mà vẫn giữ nguyên thứ tự ban đầu.
+
+00:00:48.000 --> 00:00:56.000
+06. Quy trình chuẩn gồm ba bước: chuẩn hóa định dạng, xác thực điều kiện hợp lệ và tách riêng dữ liệu sạch trước khi tính toán.
+
+00:00:56.000 --> 00:01:04.000
+Đến lượt bạn thực hành: Mở bài tập Lọc và kiểm tra dữ liệu, tự xây dựng hàm kiểm tra và thử nghiệm với các trường hợp biên.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Hàm giúp chia nhỏ chương trình thành các khối chức năng độc lập, dễ đọc và có thể gọi lại ở nhiều nơi.
+
+00:00:06.000 --> 00:00:12.000
+01. Một hàm trong Java gồm kiểu dữ liệu trả về, tên hàm, danh sách tham số trong ngoặc tròn và khối lệnh thực thi.
+
+00:00:12.000 --> 00:00:18.000
+02. Tham số đóng vai trò biến đầu vào cho hàm, còn lệnh return kết thúc hàm và gửi kết quả trả về cho nơi gọi.
+
+00:00:18.000 --> 00:00:24.000
+03. Khi hàm chỉ thực hiện thao tác như in màn hình mà không cần trả về kết quả tính toán, ta khai báo kiểu trả về là void.
+
+00:00:24.000 --> 00:00:30.000
+04. Biến khai báo bên trong hàm chỉ có hiệu lực trong phạm vi hàm đó, giúp tránh xung đột dữ liệu giữa các phần.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Hàm, thiết kế tham số và kiểu trả về phù hợp cho từng yêu cầu.

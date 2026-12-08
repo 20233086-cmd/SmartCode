@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Toán tử giúp kết hợp, biến đổi giá trị và kiểm tra điều kiện trong chương trình.
+
+00:00:06.000 --> 00:00:12.000
+01. Toán tử số học thực hiện cộng, trừ, nhân, chia và chia lấy dư. Lưu ý phép chia hai số nguyên sẽ lấy phần nguyên.
+
+00:00:12.000 --> 00:00:18.000
+02. Toán tử gán mở rộng và tăng giảm giúp rút gọn thao tác cập nhật giá trị biến như cộng bằng, trừ bằng, cộng cộng hoặc trừ trừ.
+
+00:00:18.000 --> 00:00:24.000
+03. Toán tử so sánh kiểm tra quan hệ giữa hai giá trị như bằng nhau, khác nhau, lớn hơn hoặc nhỏ hơn và trả về đúng hoặc sai.
+
+00:00:24.000 --> 00:00:30.000
+04. Toán tử logic kết hợp nhiều điều kiện bằng và, hoặc, và phủ định để đưa ra quyết định rẽ nhánh.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Toán tử, viết các biểu thức tính toán và kiểm tra kết quả trên màn hình.

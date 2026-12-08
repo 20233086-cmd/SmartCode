@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Toán tử trong Python giúp thực hiện các phép tính số học, so sánh giá trị và kết hợp các điều kiện logic.
+
+00:00:06.000 --> 00:00:12.000
+01. Trong Python, dấu gạch chéo đơn chia ra số thực, hai dấu gạch chéo chia lấy phần nguyên, phần trăm chia dư và hai dấu sao tính lũy thừa.
+
+00:00:12.000 --> 00:00:18.000
+02. Python hỗ trợ toán tử gán mở rộng như cộng bằng hoặc trừ bằng để cập nhật biến, và không sử dụng cú pháp cộng cộng.
+
+00:00:18.000 --> 00:00:24.000
+03. Toán tử so sánh trả về True hoặc False. Python cho phép viết gộp hai phép so sánh liên tiếp như 6.5 nhỏ hơn hoặc bằng score nhỏ hơn 8.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Python sử dụng các từ khóa tiếng Anh dễ đọc là and, or và not cho các phép toán logic.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Toán tử trong Python, vận dụng các phép chia và biểu thức logic để giải bài.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Trong Python, biến được tạo ngay khi gán giá trị và tự động nhận diện kiểu dữ liệu mà không cần khai báo trước.
+
+00:00:06.000 --> 00:00:12.000
+01. Kiểu int phù hợp với số đếm, còn kiểu float dùng cho số thập phân như nhiệt độ hoặc điểm trung bình.
+
+00:00:12.000 --> 00:00:18.000
+02. Kiểu logic bool trong Python chỉ có hai giá trị viết hoa chữ đầu là True và False, còn str dùng để lưu văn bản.
+
+00:00:18.000 --> 00:00:24.000
+03. Phép gán cập nhật giá trị mới cho biến. Khi cần đổi kiểu dữ liệu, dùng các hàm tích hợp như int, float hoặc str.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Tên biến trong Python nên viết theo quy tắc snake case với dấu gạch dưới và tránh trùng với từ khóa hệ thống.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Biến và kiểu dữ liệu trong Python, khởi tạo các biến và chạy kiểm tra.

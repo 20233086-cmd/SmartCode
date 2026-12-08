@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Vòng lặp giúp tự động hóa các tác vụ lặp đi lặp lại một cách ngắn gọn thay vì viết lại cùng một đoạn mã nhiều lần.
+
+00:00:06.000 --> 00:00:12.000
+01. Vòng lặp for gồm ba phần: khởi tạo biến đếm bằng let, điều kiện tiếp tục lặp và cập nhật bước nhảy sau mỗi vòng.
+
+00:00:12.000 --> 00:00:18.000
+02. Vòng lặp while kiểm tra điều kiện trước mỗi lượt chạy, còn do while luôn thực thi ít nhất một lần trước khi xét điều kiện.
+
+00:00:18.000 --> 00:00:24.000
+03. Vòng lặp for of cho phép lấy trực tiếp từng phần tử của mảng hoặc chuỗi mà không cần quản lý biến chỉ số.
+
+00:00:24.000 --> 00:00:30.000
+04. Dùng break để thoát hẳn vòng lặp khi đạt mục tiêu và continue để bỏ qua phần còn lại của lượt lặp hiện tại.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Vòng lặp trong JavaScript, thiết lập điều kiện dừng chính xác và kiểm tra kết quả.

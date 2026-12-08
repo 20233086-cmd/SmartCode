@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Bài ôn tập tổng hợp giúp kết nối toàn bộ kiến thức nền tảng của JavaScript để xây dựng chương trình hoàn chỉnh.
+
+00:00:06.000 --> 00:00:12.000
+01. Luôn dùng const cho giá trị cố định, let cho biến thay đổi và toán tử ba dấu bằng khi so sánh giá trị.
+
+00:00:12.000 --> 00:00:18.000
+02. Kết hợp các phương thức chuỗi và mảng như split, map và filter giúp làm sạch và biến đổi dữ liệu nhanh gọn.
+
+00:00:18.000 --> 00:00:24.000
+03. Đóng gói từng nhiệm vụ xử lý vào một hàm độc lập và xử lý trường hợp mảng rỗng giúp chương trình an toàn, dễ đọc.
+
+00:00:24.000 --> 00:00:30.000
+04. Trước khi hoàn thành bài, hãy rà soát lỗi dùng hai dấu bằng, lỗi cộng nhầm chuỗi với số và trường hợp mảng rỗng.
+
+00:00:30.000 --> 00:00:36.000
+Sẵn sàng cho thử thách tổng hợp: Hãy phân tích kỹ đề bài, chia nhỏ thành các hàm và kiểm thử đầy đủ. Chúc bạn thành công!

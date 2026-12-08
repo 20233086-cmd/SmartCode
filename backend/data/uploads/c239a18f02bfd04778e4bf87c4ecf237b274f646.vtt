@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Bài ôn tập tổng hợp giúp kết nối toàn bộ kiến thức nền tảng của Java Core để xây dựng chương trình hoàn chỉnh.
+
+00:00:06.000 --> 00:00:12.000
+01. Luôn chọn kiểu dữ liệu khớp với bản chất thông tin: số nguyên để đếm, số thực để đo lường và boolean cho điều kiện.
+
+00:00:12.000 --> 00:00:18.000
+02. Kết hợp vòng lặp với câu lệnh điều kiện giúp duyệt qua tập dữ liệu lớn và phân loại từng trường hợp chính xác.
+
+00:00:18.000 --> 00:00:24.000
+03. Đóng gói các bước xử lý mảng và chuỗi vào từng hàm riêng biệt giúp mã nguồn gọn gàng và dễ kiểm lỗi.
+
+00:00:24.000 --> 00:00:30.000
+04. Trước khi hoàn thành bài, hãy kiểm tra lỗi so sánh chuỗi bằng equals, lỗi chia nguyên và giới hạn chỉ số mảng.
+
+00:00:30.000 --> 00:00:36.000
+Sẵn sàng cho bài tổng hợp: Hãy chia nhỏ bài toán thành các hàm rõ ràng và kiểm thử đầy đủ các trường hợp. Chúc bạn thành công!

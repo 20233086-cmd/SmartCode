@@ -1,0 +1,22 @@
+Passwrd: 123456
+Powershell 1:
+wsl
+----------------------
+cd ~/judge0
+export PATH="$(ruby -r rubygems -e 'print Gem.user_dir')/bin:$PATH"
+export JUDGE0_VERSION=local
+export RAILS_ENV=development
+
+sudo systemctl start postgresql redis-server isolate.service
+
+bundle _2.5.23_ exec rails server -b 127.0.0.1 -p 2358
+==========================================
+Powershell 2:
+wsl
+
+cd ~/judge0
+export PATH="$(ruby -r rubygems -e 'print Gem.user_dir')/bin:$PATH"
+export JUDGE0_VERSION=local
+export RAILS_ENV=development
+
+QUEUE=local INTERVAL=0.1 VERBOSE=1 bundle _2.5.23_ exec rake environment resque:work

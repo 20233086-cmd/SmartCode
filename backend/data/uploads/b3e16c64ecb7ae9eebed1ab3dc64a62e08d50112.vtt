@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Toán tử trong JavaScript cho phép thực hiện các phép tính số học, so sánh giá trị và kết hợp biểu thức điều kiện.
+
+00:00:06.000 --> 00:00:12.000
+01. Phép chia trong JavaScript luôn trả về số thực. Để lấy phần nguyên, kết hợp hàm Math floor hoặc dùng phần trăm để lấy số dư.
+
+00:00:12.000 --> 00:00:18.000
+02. JavaScript hỗ trợ đầy đủ các toán tử gán mở rộng như cộng bằng, trừ bằng cùng toán tử tăng giảm một đơn vị cộng cộng và trừ trừ.
+
+00:00:18.000 --> 00:00:24.000
+03. Cần nhớ: Luôn dùng ba dấu bằng để so sánh nghiêm ngặt cả giá trị lẫn kiểu dữ liệu, tránh lỗi ép kiểu ngầm của hai dấu bằng.
+
+00:00:24.000 --> 00:00:30.000
+04. Các toán tử logic và, hoặc và phủ định giúp kết hợp nhiều biểu thức điều kiện để điều khiển luồng chương trình.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Toán tử trong JavaScript, viết các biểu thức tính toán và kiểm tra kết quả trên console.

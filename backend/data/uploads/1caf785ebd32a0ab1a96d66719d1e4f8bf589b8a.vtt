@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Cửa sổ trượt kích thước cố định là kỹ thuật duy trì tổng hoặc trạng thái của một đoạn con độ dài K và trượt dần sang phải trong thời gian O N.
+
+00:00:08.000 --> 00:00:16.000
+01. Khi cửa sổ dịch sang phải một vị trí, ta không cần cộng lại toàn bộ K phần tử mà chỉ cộng phần tử mới ở đầu phải và trừ phần tử cũ ở đầu trái.
+
+00:00:16.000 --> 00:00:24.000
+02. Trước tiên ta tính tổng của K phần tử đầu tiên làm giá trị khởi tạo, sau đó duyệt chỉ số i từ K đến hết mảng để cập nhật tổng cửa sổ.
+
+00:00:24.000 --> 00:00:32.000
+03. Qua bảng truy vết, mỗi bước lặp chỉ thực hiện một phép cộng và một phép trừ, cập nhật kỷ lục lớn nhất là 9 tại chỉ số i bằng 4.
+
+00:00:32.000 --> 00:00:40.000
+04. Ngoài tính tổng, cửa sổ trượt còn dùng để đếm số phần tử thỏa mãn điều kiện trong mọi đoạn con độ dài K bằng cách cập nhật biến đếm hai đầu.
+
+00:00:40.000 --> 00:00:48.000
+05. Cần lưu ý khởi tạo giá trị lớn nhất bằng tổng của cửa sổ đầu tiên thay vì số 0, tránh sai kết quả khi mảng chứa toàn số âm.
+
+00:00:48.000 --> 00:00:56.000
+06. Cửa sổ trượt kích thước cố định chỉ tốn bộ nhớ phụ O 1, rất gọn nhẹ cho các bài toán xét mọi đoạn con liên tiếp có cùng độ dài K.
+
+00:00:56.000 --> 00:01:04.000
+Đến lượt bạn thực hành: Mở bài tập Cửa sổ trượt có kích thước cố định, tự cài đặt vòng lặp trượt trong O N và kiểm thử đầy đủ.

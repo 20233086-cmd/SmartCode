@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Chuỗi ký tự trong Python hỗ trợ nhiều công cụ mạnh mẽ như cắt lát chuỗi và chèn biến trực tiếp bằng f string.
+
+00:00:06.000 --> 00:00:12.000
+01. Hàm len trả về độ dài chuỗi. Bạn có thể dùng chỉ số âm để lấy ký tự từ cuối lên và dấu hai chấm để cắt chuỗi con.
+
+00:00:12.000 --> 00:00:18.000
+02. Các phương thức như strip, lower, upper và replace giúp làm sạch khoảng trắng và biến đổi nội dung văn bản nhanh chóng.
+
+00:00:18.000 --> 00:00:24.000
+03. Phương thức split tách văn bản thành danh sách các từ, ngược lại join nối các phần tử thành một chuỗi hoàn chỉnh.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Trong Python, toán tử in kiểm tra chuỗi con rất trực quan và dấu hai bằng so sánh trực tiếp nội dung hai chuỗi.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Chuỗi ký tự trong Python và áp dụng các kỹ thuật cắt chuỗi vừa học.

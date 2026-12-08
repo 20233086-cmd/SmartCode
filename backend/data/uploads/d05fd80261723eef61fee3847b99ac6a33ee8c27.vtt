@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Tổng hợp dữ liệu theo nhóm là kỹ thuật gom các bản ghi cùng phân loại vào chung một khóa của dictionary để tính toán thống kê.
+
+00:00:08.000 --> 00:00:16.000
+01. Để tính tổng theo nhóm, ta dùng phương thức get với giá trị khởi đầu là 0 và cộng dồn giá trị của từng bản ghi vào nhóm tương ứng.
+
+00:00:16.000 --> 00:00:24.000
+02. Khi cần giữ lại toàn bộ danh sách thành viên của mỗi nhóm, hãy khởi tạo một danh sách rỗng cho khóa mới rồi nối phần tử vào.
+
+00:00:24.000 --> 00:00:32.000
+03. Phương thức setdefault giúp khởi tạo danh sách rỗng cho khóa mới và nối phần tử ngay trên cùng một dòng lệnh.
+
+00:00:32.000 --> 00:00:40.000
+04. Để tính trung bình theo nhóm, hãy gom các giá trị vào danh sách của từng nhóm rồi chia tổng cho số phần tử của nhóm đó.
+
+00:00:40.000 --> 00:00:48.000
+05. Khi tìm mức cao nhất theo từng nhóm, hãy cập nhật giá trị nếu nhóm chưa tồn tại hoặc giá trị mới lớn hơn mức đang lưu.
+
+00:00:48.000 --> 00:00:56.000
+06. Lớp defaultdict trong thư viện collections tự động tạo giá trị khởi đầu khi truy cập khóa mới, giúp mã nguồn sạch sẽ hơn.
+
+00:00:56.000 --> 00:01:04.000
+Đến lượt bạn thực hành: Mở bài tập Tổng hợp dữ liệu theo nhóm, chọn cấu trúc lưu trữ phù hợp và xuất báo cáo thống kê.

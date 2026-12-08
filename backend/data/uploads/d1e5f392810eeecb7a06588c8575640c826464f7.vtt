@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Vòng lặp giúp thực thi một khối lệnh nhiều lần liên tiếp cho đến khi điều kiện dừng được thỏa mãn.
+
+00:00:06.000 --> 00:00:12.000
+01. Vòng lặp for phù hợp khi biết trước số lần lặp, gồm ba phần: khởi tạo biến đếm, điều kiện lặp và cập nhật bước nhảy.
+
+00:00:12.000 --> 00:00:18.000
+02. Vòng lặp while kiểm tra điều kiện trước khi chạy thân vòng lặp, thích hợp khi số lần lặp phụ thuộc vào điều kiện động.
+
+00:00:18.000 --> 00:00:24.000
+03. Vòng lặp do while luôn chạy thân vòng lặp ít nhất một lần rồi mới kiểm tra điều kiện ở cuối mỗi vòng.
+
+00:00:24.000 --> 00:00:30.000
+04. Dùng break để thoát ngay khỏi vòng lặp và continue để bỏ qua phần còn lại của lượt lặp hiện tại.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Vòng lặp, thiết lập điều kiện dừng chính xác và chạy kiểm tra kết quả.

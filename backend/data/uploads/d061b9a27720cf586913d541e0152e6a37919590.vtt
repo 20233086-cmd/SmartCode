@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Vòng lặp trong Python giúp lặp lại một khối lệnh nhiều lần thông qua cấu trúc for với hàm range hoặc vòng lặp while.
+
+00:00:06.000 --> 00:00:12.000
+01. Vòng lặp for thường kết hợp với hàm range, lưu ý giá trị kết thúc trong range không bao gồm cận trên.
+
+00:00:12.000 --> 00:00:18.000
+02. Vòng lặp while tiếp tục chạy chừng nào biểu thức điều kiện còn trả về True, thích hợp cho các bài toán dừng theo điều kiện.
+
+00:00:18.000 --> 00:00:24.000
+03. Dùng câu lệnh break để thoát ngay khỏi vòng lặp và continue để nhảy sang lượt lặp tiếp theo.
+
+00:00:24.000 --> 00:00:30.000
+04. Python cho phép duyệt trực tiếp từng phần tử của chuỗi hay danh sách. Với while, luôn nhớ cập nhật biến để tránh lặp vô hạn.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Vòng lặp trong Python, thiết lập đúng cận lặp và kiểm tra kết quả.

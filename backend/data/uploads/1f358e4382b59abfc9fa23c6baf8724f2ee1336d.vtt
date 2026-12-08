@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Thuật toán là dãy các bước hữu hạn và chính xác để giải quyết một bài toán từ dữ liệu đầu vào đến kết quả đầu ra.
+
+00:00:06.000 --> 00:00:12.000
+01. Kỹ thuật đặt biến đếm hoặc biến tổng kết hợp điều kiện kiểm tra trong vòng lặp giúp giải quyết nhiều bài toán thống kê.
+
+00:00:12.000 --> 00:00:18.000
+02. Tìm kiếm tuyến tính kiểm tra tuần tự từng phần tử cho đến khi gặp giá trị cần tìm hoặc đi hết danh sách.
+
+00:00:18.000 --> 00:00:24.000
+03. Thao tác hoán đổi hai giá trị qua biến trung gian là nền tảng cho các thuật toán sắp xếp cơ bản như sắp xếp nổi bọt.
+
+00:00:24.000 --> 00:00:30.000
+04. Khi kiểm tra số nguyên tố, chỉ cần duyệt ước số từ 2 đến căn bậc hai của n để tối ưu số bước lặp.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Thuật toán cơ bản, phân tích từng bước giải và kiểm thử với các trường hợp biên.

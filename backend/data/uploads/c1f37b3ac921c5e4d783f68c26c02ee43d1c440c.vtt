@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Chuỗi ký tự String lưu trữ dữ liệu văn bản và hỗ trợ nhiều phương thức thao tác có sẵn trong Java.
+
+00:00:06.000 --> 00:00:12.000
+01. Dùng phương thức length để đếm số ký tự và charAt để lấy ký tự tại vị trí mong muốn, lưu ý chỉ số bắt đầu từ 0.
+
+00:00:12.000 --> 00:00:18.000
+02. Phương thức substring giúp trích xuất một đoạn chuỗi con, còn contains kiểm tra chuỗi có chứa từ khóa hay không.
+
+00:00:18.000 --> 00:00:24.000
+03. Các phương thức trim, toUpperCase và toLowerCase giúp làm sạch khoảng trắng thừa và chuẩn hóa chữ hoa chữ thường.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Luôn dùng phương thức equals để so sánh nội dung hai chuỗi trong Java, tuyệt đối không dùng toán tử hai dấu bằng.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Chuỗi ký tự và áp dụng các phương thức xử lý văn bản vừa học.

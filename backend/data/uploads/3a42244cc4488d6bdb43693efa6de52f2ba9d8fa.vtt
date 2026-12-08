@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Câu lệnh điều kiện giúp chương trình kiểm tra biểu thức logic và quyết định khối lệnh nào sẽ được thực thi.
+
+00:00:06.000 --> 00:00:12.000
+01. Cấu trúc if else thực hiện nhánh thứ nhất khi điều kiện đúng, và chạy nhánh else khi điều kiện sai.
+
+00:00:12.000 --> 00:00:18.000
+02. Khi có nhiều trường hợp cần phân loại, dùng else if để kiểm tra tuần tự các điều kiện từ trên xuống dưới.
+
+00:00:18.000 --> 00:00:24.000
+03. Câu lệnh switch case giúp mã nguồn gọn gàng hơn khi so sánh một biến với nhiều giá trị cố định.
+
+00:00:24.000 --> 00:00:30.000
+04. Toán tử ba ngôi viết gọn phép gán theo điều kiện. Lưu ý dùng hai dấu bằng để so sánh và đừng quên break trong switch.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Câu lệnh điều kiện, viết các nhánh kiểm tra và chạy thử với nhiều bộ dữ liệu.

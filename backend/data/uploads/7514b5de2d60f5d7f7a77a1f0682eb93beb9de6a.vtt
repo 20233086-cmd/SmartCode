@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Câu lệnh điều kiện trong Python dùng dấu hai chấm và quy tắc thụt đầu dòng để xác định khối lệnh thực thi.
+
+00:00:06.000 --> 00:00:12.000
+01. Cấu trúc if else kiểm tra biểu thức điều kiện, nếu đúng chạy nhánh đầu tiên và nếu sai chạy nhánh else.
+
+00:00:12.000 --> 00:00:18.000
+02. Khi cần kiểm tra nhiều điều kiện nối tiếp nhau, Python sử dụng từ khóa elif rất ngắn gọn.
+
+00:00:18.000 --> 00:00:24.000
+03. Python cho phép gán giá trị theo điều kiện trên một dòng với cấu trúc giá trị đúng if điều kiện else giá trị sai.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Python không dùng ngoặc nhọn mà dựa hoàn toàn vào thụt lề, vì vậy các lệnh cùng khối phải thẳng hàng.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Câu lệnh điều kiện trong Python và kiểm thử với nhiều giá trị đầu vào.

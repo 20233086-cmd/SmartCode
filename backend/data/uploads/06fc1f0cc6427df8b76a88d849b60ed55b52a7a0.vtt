@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Hàm trong JavaScript đóng gói một khối xử lý có tên gọi riêng, giúp tái sử dụng mã nguồn và tổ chức chương trình rõ ràng.
+
+00:00:06.000 --> 00:00:12.000
+01. Tham số truyền dữ liệu đầu vào cho hàm, còn câu lệnh return trả kết quả tính toán về nơi đã gọi hàm.
+
+00:00:12.000 --> 00:00:18.000
+02. Arrow function cung cấp cú pháp khai báo hàm ngắn gọn và rất thuận tiện khi truyền hàm làm đối số cho map hoặc filter.
+
+00:00:18.000 --> 00:00:24.000
+03. Bạn có thể gán giá trị mặc định ngay trên danh sách tham số để hàm tự dùng giá trị dự phòng khi thiếu đối số.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Biến khai báo bằng let hoặc const bên trong hàm chỉ có hiệu lực cục bộ trong phạm vi hàm đó.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Hàm trong JavaScript, thiết kế tham số và giá trị trả về phù hợp cho từng yêu cầu.

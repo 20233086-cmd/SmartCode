@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Dictionary lưu trữ dữ liệu theo cặp khóa và giá trị, là cấu trúc tối ưu nhất để đếm số lần xuất hiện của các phần tử.
+
+00:00:08.000 --> 00:00:16.000
+01. Cách cơ bản nhất là kiểm tra xem phần tử đã có trong dictionary chưa: nếu có thì tăng thêm 1, nếu chưa thì khởi tạo bằng 1.
+
+00:00:16.000 --> 00:00:24.000
+02. Sử dụng phương thức get với giá trị mặc định là 0 giúp rút gọn toàn bộ khối rẽ nhánh thành một dòng lệnh duy nhất.
+
+00:00:24.000 --> 00:00:32.000
+03. Vì chuỗi cũng là một dãy các ký tự nên ta có thể duyệt trực tiếp từng ký tự và đếm tần suất bằng phương thức get.
+
+00:00:32.000 --> 00:00:40.000
+04. Để tìm phần tử xuất hiện nhiều nhất, hãy duyệt qua từng cặp khóa và giá trị bằng phương thức items của dictionary.
+
+00:00:40.000 --> 00:00:48.000
+05. Hàm sorted kết hợp tham số key lambda x 1 giúp sắp xếp bảng tần suất theo thứ tự giảm dần của số lần xuất hiện.
+
+00:00:48.000 --> 00:00:56.000
+06. Thư viện collections cung cấp lớp Counter hỗ trợ đếm nhanh và lấy top phần tử phổ biến nhất qua phương thức most common.
+
+00:00:56.000 --> 00:01:04.000
+Đến lượt bạn thực hành: Mở bài tập Đếm tần suất bằng dictionary, tự cài đặt vòng lặp đếm và tìm phần tử xuất hiện nhiều nhất.

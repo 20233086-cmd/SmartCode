@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Khi phải tính tổng nhiều đoạn con liên tiếp trên mảng lớn, kỹ thuật tổng tiền tố giúp trả lời mỗi truy vấn ngay lập tức trong thời gian O 1.
+
+00:00:08.000 --> 00:00:16.000
+01. Mảng tổng tiền tố có độ dài N cộng 1, với phần tử đầu bằng 0 và phần tử thứ i lưu tổng của i phần tử đầu tiên trong mảng gốc.
+
+00:00:16.000 --> 00:00:24.000
+02. Để tính tổng từ chỉ số L đến R, ta chỉ cần lấy prefix tại R cộng 1 trừ đi prefix tại L trong đúng một phép trừ.
+
+00:00:24.000 --> 00:00:32.000
+03. Ta viết riêng hàm build prefix để tạo mảng cộng dồn một lần, sau đó hàm range sum sẽ trả về kết quả cho mọi cặp L và R.
+
+00:00:32.000 --> 00:00:40.000
+04. Cần lưu ý hệ chỉ số của đề bài: nếu đề đánh số phần tử từ 1 thì công thức truy vấn đoạn từ L đến R sẽ là prefix R trừ prefix L trừ 1.
+
+00:00:40.000 --> 00:00:48.000
+05. Bằng cách biến đổi mảng gốc thành mảng nhị phân 1 và 0 theo điều kiện, tổng tiền tố giúp đếm số phần tử thỏa mãn trên mọi đoạn.
+
+00:00:48.000 --> 00:00:56.000
+06. Tổng tiền tố phát huy tối đa sức mạnh khi dữ liệu ít thay đổi và có nhiều truy vấn liên tiếp trên các đoạn con.
+
+00:00:56.000 --> 00:01:04.000
+Đến lượt bạn thực hành: Mở bài tập Tổng tiền tố và truy vấn đoạn, xây dựng mảng cộng dồn và kiểm tra với nhiều truy vấn.

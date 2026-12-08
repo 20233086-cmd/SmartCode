@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Thuật toán là trình tự các bước giải quyết vấn đề một cách chính xác từ dữ liệu đầu vào đến kết quả mong muốn.
+
+00:00:06.000 --> 00:00:12.000
+01. Kỹ thuật dùng biến đếm hoặc biến tích lũy kết hợp câu lệnh if trong vòng lặp giải quyết hiệu quả các bài toán thống kê.
+
+00:00:12.000 --> 00:00:18.000
+02. Tìm kiếm tuyến tính duyệt tuần tự từng phần tử theo chỉ số cho đến khi bắt gặp giá trị cần tìm.
+
+00:00:18.000 --> 00:00:24.000
+03. Python hỗ trợ hoán đổi hai giá trị trực tiếp không cần biến trung gian, rất thuận tiện khi cài đặt các thuật toán sắp xếp.
+
+00:00:24.000 --> 00:00:30.000
+04. Khi kiểm tra số nguyên tố, ta chỉ cần kiểm tra ước số từ 2 đến phần nguyên căn bậc hai của n để tăng tốc độ chạy.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Thuật toán cơ bản trong Python, tự cài đặt từng bước thuật toán và kiểm tra trường hợp biên.

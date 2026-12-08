@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Trong JavaScript hiện đại, dùng từ khóa let để khai báo biến có thể thay đổi và const cho các giá trị cố định.
+
+00:00:06.000 --> 00:00:12.000
+01. JavaScript dùng chung kiểu number cho cả số nguyên và số thực, còn dấu nháy huyền giúp chèn biến trực tiếp vào chuỗi.
+
+00:00:12.000 --> 00:00:18.000
+02. Ngoài boolean nhận true hoặc false, JavaScript phân biệt undefined cho biến chưa có giá trị và null cho giá trị rỗng có chủ đích.
+
+00:00:18.000 --> 00:00:24.000
+03. Toán tử typeof giúp kiểm tra kiểu dữ liệu hiện tại, còn hàm Number hoặc String giúp chuyển đổi kiểu an toàn.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Tên biến trong JavaScript đặt theo chuẩn camelCase và nên ưu tiên let hoặc const thay vì từ khóa cũ var.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Biến và kiểu dữ liệu trong JavaScript, khai báo biến bằng let hoặc const và chạy thử.

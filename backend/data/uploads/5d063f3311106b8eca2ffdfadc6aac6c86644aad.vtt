@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Hàm trong Python được định nghĩa bằng từ khóa def, giúp đóng gói chức năng để tái sử dụng nhiều lần.
+
+00:00:06.000 --> 00:00:12.000
+01. Hàm nhận dữ liệu đầu vào thông qua các tham số trong ngoặc tròn và trả về kết quả xử lý bằng câu lệnh return.
+
+00:00:12.000 --> 00:00:18.000
+02. Python cho phép đặt giá trị mặc định cho tham số, giúp lời gọi hàm ngắn gọn hơn khi không cần truyền đủ mọi đối số.
+
+00:00:18.000 --> 00:00:24.000
+03. Một điểm tiện lợi của Python là hàm có thể trả về nhiều giá trị cùng lúc và gán trực tiếp vào nhiều biến.
+
+00:00:24.000 --> 00:00:30.000
+04. Cần nhớ: Biến khai báo bên trong hàm chỉ có phạm vi hoạt động cục bộ, giúp giữ cho chương trình an toàn và rõ ràng.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Hàm trong Python, thiết kế hàm với tham số và giá trị trả về phù hợp.

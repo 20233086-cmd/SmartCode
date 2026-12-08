@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Câu lệnh điều kiện trong JavaScript đặt biểu thức kiểm tra trong ngoặc tròn và khối lệnh thực thi bên trong cặp ngoặc nhọn.
+
+00:00:06.000 --> 00:00:12.000
+01. Cấu trúc if else thực thi nhánh đầu tiên khi điều kiện đúng và chuyển sang nhánh else khi điều kiện sai.
+
+00:00:12.000 --> 00:00:18.000
+02. Khi bài toán có nhiều mức phân loại, sử dụng else if để kiểm tra lần lượt từng điều kiện từ trên xuống.
+
+00:00:18.000 --> 00:00:24.000
+03. Câu lệnh switch case giúp mã nguồn mạch lạc khi đối chiếu một biến với nhiều giá trị cố định, lưu ý thêm break ở cuối mỗi nhánh.
+
+00:00:24.000 --> 00:00:30.000
+04. Toán tử ba ngôi rút gọn phép gán theo điều kiện trên một dòng. Lưu ý 0, chuỗi rỗng, null và undefined đều bị coi là sai trong điều kiện.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Câu lệnh điều kiện trong JavaScript và kiểm thử với nhiều trường hợp dữ liệu.

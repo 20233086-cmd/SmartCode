@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Chuỗi trong JavaScript lưu trữ văn bản và hỗ trợ cú pháp template literal với dấu nháy huyền để nhúng biến trực tiếp.
+
+00:00:06.000 --> 00:00:12.000
+01. Thuộc tính length trả về tổng số ký tự của chuỗi, còn dấu ngoặc vuông lấy ký tự tại vị trí chỉ số tính từ 0.
+
+00:00:12.000 --> 00:00:18.000
+02. Phương thức slice giúp trích xuất một đoạn chuỗi con, còn includes kiểm tra xem chuỗi có chứa từ khóa hay không.
+
+00:00:18.000 --> 00:00:24.000
+03. Các phương thức trim, toUpperCase và toLowerCase giúp làm sạch khoảng trắng thừa và chuẩn hóa kiểu chữ.
+
+00:00:24.000 --> 00:00:30.000
+04. Phương thức split tách một chuỗi thành mảng các phần tử theo ký tự phân cách, còn join thực hiện chiều ngược lại.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Chuỗi ký tự trong JavaScript và áp dụng các phương thức xử lý văn bản vừa học.

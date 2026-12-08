@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Thuật toán là trình tự các bước xử lý rõ ràng để giải quyết bài toán từ dữ liệu đầu vào đến kết quả đầu ra.
+
+00:00:06.000 --> 00:00:12.000
+01. Kỹ thuật đặt biến đếm hoặc biến tổng kết hợp kiểm tra điều kiện trong vòng lặp giải quyết nhiều bài toán thống kê.
+
+00:00:12.000 --> 00:00:18.000
+02. Tìm kiếm tuyến tính kiểm tra lần lượt từng phần tử từ đầu đến cuối mảng và trả về vị trí đầu tiên tìm thấy.
+
+00:00:18.000 --> 00:00:24.000
+03. Cú pháp destructuring giúp hoán đổi hai biến trong một dòng lệnh, rất tiện lợi khi cài đặt các thuật toán sắp xếp.
+
+00:00:24.000 --> 00:00:30.000
+04. Khi kiểm tra số nguyên tố, chỉ cần duyệt ước số từ 2 đến căn bậc hai của n để tối ưu hiệu năng thuật toán.
+
+00:00:30.000 --> 00:00:36.000
+Đến lượt bạn thực hành: Mở bài tập Thuật toán cơ bản trong JavaScript, cài đặt từng bước thuật toán và kiểm thử các trường hợp biên.

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Tìm kiếm nhị phân là thuật toán chia đôi phạm vi tìm kiếm sau mỗi bước trên danh sách đã sắp xếp, giúp giảm độ phức tạp xuống O log N.
+
+00:00:08.000 --> 00:00:16.000
+01. Ở mỗi bước, ta tính chỉ số giữa mid. Nếu giá trị tại mid nhỏ hơn mục tiêu thì dịch biên trái sang phải, ngược lại dịch biên phải sang trái.
+
+00:00:16.000 --> 00:00:24.000
+02. Vòng lặp chạy chừng nào left nhỏ hơn hoặc bằng right. Khi tìm thấy trả về ngay chỉ số mid, nếu kết thúc vòng lặp mà chưa thấy thì trả về âm 1.
+
+00:00:24.000 --> 00:00:32.000
+03. Cần tránh ba lỗi phổ biến: tìm trên mảng chưa sắp xếp, thiếu dấu bằng ở điều kiện while và quên cộng hoặc trừ 1 khi cập nhật biên.
+
+00:00:32.000 --> 00:00:40.000
+04. Khi danh sách có các số trùng nhau, muốn tìm vị trí đầu tiên hãy lưu lại mid khi khớp và tiếp tục thu hẹp biên phải sang trái.
+
+00:00:40.000 --> 00:00:48.000
+05. Tìm kiếm nhị phân còn áp dụng để dò tìm kết quả tối ưu trong một khoảng giá trị khi tính chất bài toán có tính đơn điệu.
+
+00:00:48.000 --> 00:00:56.000
+06. Module bisect có sẵn trong Python cung cấp hàm bisect left và bisect right giúp xác định nhanh vị trí biên trong danh sách đã sắp xếp.
+
+00:00:56.000 --> 00:01:04.000
+Đến lượt bạn thực hành: Mở bài tập Tìm kiếm nhị phân, tự viết hàm tìm kiếm bằng hai con trỏ biên và kiểm thử đầy đủ.
